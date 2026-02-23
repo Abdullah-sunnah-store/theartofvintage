@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(echo Not a git repo:)",
+      "Bash(cd:*)"
+    ]
+  }
+}
