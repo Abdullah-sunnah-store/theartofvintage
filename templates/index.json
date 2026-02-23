@@ -1,44 +1,46 @@
-/*
- * ------------------------------------------------------------
- * IMPORTANT: The contents of this file are auto-generated.
- *
- * This file may be updated by the Shopify admin theme editor
- * or related systems. Please exercise caution as any changes
- * made to this file may be overwritten.
- * ------------------------------------------------------------
- */
 {
   "sections": {
-    "image_banner": {
+    "hero_banner": {
       "type": "image-banner",
       "blocks": {
+        "subheading": {
+          "type": "text",
+          "settings": {
+            "text": "Art Prints & Merchandise",
+            "text_style": "caption-with-letter-spacing"
+          }
+        },
         "heading": {
           "type": "heading",
           "settings": {
-            "heading": "Browse our latest products",
-            "heading_size": "h0"
+            "heading": "The Art of <em>Vintage</em>",
+            "heading_size": "hxxl"
           }
         },
-        "button": {
+        "tagline": {
+          "type": "text",
+          "settings": {
+            "text": "Vintage posters and curated merchandise, printed in-house with gallery-quality precision.",
+            "text_style": "body"
+          }
+        },
+        "buttons": {
           "type": "buttons",
           "settings": {
-            "button_label_1": "Shop all",
-            "button_link_1": "shopify://collections/all",
-            "button_style_secondary_1": true,
-            "button_label_2": "",
-            "button_link_2": "",
-            "button_style_secondary_2": false
+            "button_label_1": "Shop Prints",
+            "button_link_1": "shopify://collections/prints",
+            "button_style_secondary_1": false,
+            "button_label_2": "Browse Merch",
+            "button_link_2": "shopify://collections/merch",
+            "button_style_secondary_2": true
           }
         }
       },
-      "block_order": [
-        "heading",
-        "button"
-      ],
+      "block_order": ["subheading", "heading", "tagline", "buttons"],
       "settings": {
         "image_overlay_opacity": 40,
         "image_height": "large",
-        "desktop_content_position": "bottom-center",
+        "desktop_content_position": "middle-center",
         "show_text_box": false,
         "image_behavior": "none",
         "desktop_content_alignment": "center",
@@ -48,37 +50,207 @@
         "show_text_below": false
       }
     },
-    "featured_collection": {
+    "collection_list": {
+      "type": "collection-list",
+      "blocks": {
+        "cat_vintage_ads": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "vintage-ads"
+          }
+        },
+        "cat_travel": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "travel"
+          }
+        },
+        "cat_movies": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "movies"
+          }
+        },
+        "cat_botanicals": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "botanicals"
+          }
+        },
+        "cat_holiday": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "holiday"
+          }
+        },
+        "cat_military": {
+          "type": "featured_collection",
+          "settings": {
+            "collection": "military"
+          }
+        }
+      },
+      "block_order": [
+        "cat_vintage_ads",
+        "cat_travel",
+        "cat_movies",
+        "cat_botanicals",
+        "cat_holiday",
+        "cat_military"
+      ],
+      "settings": {
+        "title": "Browse by Category",
+        "heading_size": "h1",
+        "image_ratio": "square",
+        "columns_desktop": 3,
+        "color_scheme": "scheme-1",
+        "show_view_all": false,
+        "columns_mobile": "2",
+        "swipe_on_mobile": true,
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "popular_prints": {
       "type": "featured-collection",
       "settings": {
-        "title": "Featured products",
-        "heading_size": "h2",
+        "title": "Popular Prints",
+        "heading_size": "h1",
         "description": "",
         "show_description": false,
         "description_style": "body",
-        "collection": "all",
-        "products_to_show": 8,
+        "collection": "prints",
+        "products_to_show": 4,
         "columns_desktop": 4,
         "color_scheme": "scheme-1",
         "full_width": false,
         "show_view_all": true,
-        "view_all_style": "solid",
+        "view_all_style": "link",
         "enable_desktop_slider": false,
-        "swipe_on_mobile": false,
-        "image_ratio": "adapt",
+        "swipe_on_mobile": true,
+        "image_ratio": "portrait",
         "image_shape": "default",
         "show_secondary_image": true,
         "show_vendor": false,
         "show_rating": false,
         "quick_add": "none",
         "columns_mobile": "2",
-        "padding_top": 44,
-        "padding_bottom": 36
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "merch_section": {
+      "type": "featured-collection",
+      "settings": {
+        "title": "Merch",
+        "heading_size": "h1",
+        "description": "From tees to tote bags — carry your favorite art everywhere.",
+        "show_description": true,
+        "description_style": "subtitle",
+        "collection": "merch",
+        "products_to_show": 4,
+        "columns_desktop": 4,
+        "color_scheme": "scheme-2",
+        "full_width": false,
+        "show_view_all": true,
+        "view_all_style": "outline",
+        "enable_desktop_slider": false,
+        "swipe_on_mobile": true,
+        "image_ratio": "square",
+        "image_shape": "default",
+        "show_secondary_image": true,
+        "show_vendor": false,
+        "show_rating": false,
+        "quick_add": "none",
+        "columns_mobile": "2",
+        "padding_top": 60,
+        "padding_bottom": 60
+      }
+    },
+    "why_choose_us": {
+      "type": "multicolumn",
+      "blocks": {
+        "col_curated": {
+          "type": "column",
+          "settings": {
+            "title": "Curated Collections",
+            "text": "<p>Handpicked art across six distinct categories.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "col_printed": {
+          "type": "column",
+          "settings": {
+            "title": "Printed In-House",
+            "text": "<p>Gallery-quality prints on premium materials.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        },
+        "col_sizes": {
+          "type": "column",
+          "settings": {
+            "title": "Multiple Sizes",
+            "text": "<p>Every piece available in a range of sizes to fit any space.</p>",
+            "link_label": "",
+            "link": ""
+          }
+        }
+      },
+      "block_order": ["col_curated", "col_printed", "col_sizes"],
+      "settings": {
+        "title": "Art, Made to Order",
+        "heading_size": "h1",
+        "image_width": "third",
+        "image_ratio": "circle",
+        "button_label": "",
+        "button_link": "",
+        "columns_desktop": 3,
+        "column_alignment": "center",
+        "background_style": "none",
+        "color_scheme": "scheme-2",
+        "columns_mobile": "1",
+        "swipe_on_mobile": false,
+        "padding_top": 72,
+        "padding_bottom": 72
+      }
+    },
+    "newsletter": {
+      "type": "newsletter",
+      "blocks": {
+        "nl_heading": {
+          "type": "heading",
+          "settings": {
+            "heading": "New Drops & Exclusives",
+            "heading_size": "h1"
+          }
+        },
+        "nl_paragraph": {
+          "type": "paragraph",
+          "settings": {
+            "text": "<p>Be the first to know when new art drops. Sign up for exclusive releases and early access.</p>"
+          }
+        },
+        "nl_form": {
+          "type": "email_form"
+        }
+      },
+      "block_order": ["nl_heading", "nl_paragraph", "nl_form"],
+      "settings": {
+        "color_scheme": "scheme-3",
+        "full_width": true,
+        "padding_top": 60,
+        "padding_bottom": 60
       }
     }
   },
   "order": [
-    "image_banner",
-    "featured_collection"
+    "hero_banner",
+    "collection_list",
+    "popular_prints",
+    "merch_section",
+    "why_choose_us",
+    "newsletter"
   ]
 }
